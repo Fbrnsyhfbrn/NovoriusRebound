@@ -1,0 +1,1 @@
+Installer-only patch: search selected suite root for missing interop assembly; list SDK files in CHECK.bat. No cross-version DLL fallback. Windows build not tested. Engine and UI unchanged. If SDK files are absent, repair/install relevant Corel components and send diagnostic report.

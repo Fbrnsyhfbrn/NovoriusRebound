@@ -1,0 +1,7 @@
+JXL Novorius Rebound 0.7.5 — JXL to GIF
+Close CorelDRAW, run INSTALL.bat as administrator, select installed version.
+Check Docker footer v0.7.5. Click JXL -> GIF (all frames), select JXL file(s).
+Output is saved beside originals. GIF uses djxl/APNG; no silent Pillow fallback.
+GIF timing is rounded to 10ms; GIF has 256 colors per palette and binary transparency.
+Identical frames can merge in GIF. Actual frame count is logged; animated input collapsing to one frame is rejected.
+Local tests simulate APNG decoding and verify actual five-frame GIF and timing; Windows/CorelDRAW and actual djxl animation not verified here.
